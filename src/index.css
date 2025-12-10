@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-blue-950: hsl(256, 26%, 20%);
+  --color-blue-500: hsl(216, 30%, 68%);
+  --color-gray-950: hsl(270, 9%, 17%);
+  --color-gray-700: hsl(273, 4%, 51%);
+  --color-gray-50: hsl(0, 0%, 98%);
+}
+
+body{
+  font-family: "Karla", sans-serif;
+  /* background-color: hsl(0, 0%, 98%); */
+}
+
+h1,h2,h3{
+   font-family: "DM Serif Display", serif;
+}
+
+.hero-section{
+  background-image: url('/assets/images/bg-pattern-intro-left-desktop.svg'), url('/assets/images/bg-pattern-intro-right-desktop.svg');
+  background-repeat: no-repeat;
+  background-position: bottom left, top right;
+  background-size: 150px, 350px;
+}
